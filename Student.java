@@ -28,4 +28,18 @@ public class Student {
         }
         return marks.length == 0 ? 0.0 : (double) total / marks.length;
     }
+
+    public char grade() {
+        double average = average();
+        if (average >= 85) {
+            return 'A';
+        } else if (average >= 75) {
+            return 'B';
+        } else if (average >= 65) {
+            return 'C';
+        } else if (average >= 50) {
+            return 'D';
+        }
+        return 'F';
+    }
 }
